@@ -1,31 +1,44 @@
+/* Parte principal da aplicação */
 .App {
   text-align: center;
+  font-family: Arial, sans-serif;
+  margin-top: 30px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Campo input */
+input {
+  padding: 8px;
+  margin-right: 10px;
+  width: 250px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Botões */
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+/* Lista */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+/* Cada tarefa */
+.todo-item {
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  width: 350px;
+  margin: 10px auto;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-.heart {
-  color: #ff0000;
-}
-
-.small {
-  font-size: 0.75rem;
+/* Tarefa concluída */
+.completed {
+  text-decoration: line-through;
+  color: grey;
 }
